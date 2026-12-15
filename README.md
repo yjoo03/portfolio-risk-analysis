@@ -63,8 +63,3 @@ and bootstrap versus normal-model VaR/CVaR.
 - Covariances are assumed stable over time.
 - No transaction costs, taxes or currency effects (Korean stocks are in KRW).
 - Not investment advice.
-
-## Background
-
-A personal project that applies ideas from my statistics coursework (Monte Carlo simulation,
-variance of linear combinations, quantiles) to real market data.
